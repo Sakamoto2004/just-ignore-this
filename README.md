@@ -38,12 +38,13 @@ docker run --rm \
 
 ## Daily Job & Logs
 
-This scraper is deployed as a daily scheduled job on **Railway**.
+This scraper is deployed on **Railway**.
 
-* **Daily Job Logs:** [View Daily Job Logs](https://github.com/Sakamoto2004/just-ignore-this/blob/main/first_run.txt) 
+* **First run:** [First run](https://github.com/Sakamoto2004/just-ignore-this/blob/main/first_run.txt) 
+* **Second run:** [Second run](https://github.com/Sakamoto2004/just-ignore-this/blob/main/second_run.txt) 
 
 ## Sample Assistant Response
 
-Below is a screenshot of the assistant answering a sample question (*"How do I use content tags in the playlist?"*) using `file_search` on the synced Vector Store:
+Below is a screenshot of the assistant answering a sample question (*"how do I use the tableau app?"*):
 
-![Assistant answering sample question about content tags](./res/Screenshot from 2026-12-26 19-22-03.png) 
+![Assistant answering sample question](https://github.com/Sakamoto2004/just-ignore-this/blob/main/res/Screenshot%20from%202026-12-26%2019-22-03.png) 

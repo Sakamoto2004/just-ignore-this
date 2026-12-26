@@ -1,0 +1,8 @@
+2026-12-26T12:42:18.148Z [inf] Mounting volume on: /var/lib/containers/railwayapp/bind-mounts/a07363ca-40b5-4b3e-896b-b31f4d970c03/vol_8cu9leepq3x1pgqj
+2026-12-26T12:42:18.148Z [inf] Starting Container
+2026-12-26T12:42:18.884Z [inf] 12:42:18 | INFO    | scraper.guard | Loaded guard state from 'articles_md': 50 IDs, 50 slugs
+2026-12-26T12:42:18.884Z [inf] 12:42:18 | INFO    | scraper.client | Fetching article list page 1: https://support.optisigns.com/api/v2/help_center/en-us/articles?per_page=50
+2026-12-26T12:42:18.884Z [inf] 12:42:18 | INFO    | scraper.client | GET https://support.optisigns.com/api/v2/help_center/en-us/articles?per_page=50 (attempt 1/3)
+2026-12-26T12:42:18.884Z [inf] 12:42:18 | INFO    | scraper.client | Page 1 returned 50 article summaries
+2026-12-26T12:42:18.884Z [inf] 12:42:18 | INFO    | scraper.main | Done: created 0, updated 0, skipped 50 in ./articles_md/
+2026-12-26T12:42:18.884Z [inf] 12:42:18 | INFO    | scraper.vector_store | No created or updated Markdown files to sync to Vector Store.
