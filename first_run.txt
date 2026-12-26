@@ -1,0 +1,313 @@
+2026-12-26T12:03:28.797Z [inf] Mounting volume on: /var/lib/containers/railwayapp/bind-mounts/260eefd9-1efd-45f0-ae6b-21c8e9a2867f/vol_8cu9leepq3x1pgqj
+2026-12-26T12:03:28.797Z [inf] Starting Container
+2026-12-26T12:03:30.808Z [inf] 12:03:29 | INFO    | scraper.guard | Loaded guard state from 'articles_md': 0 IDs, 0 slugs
+2026-12-26T12:03:30.808Z [inf] 12:03:29 | INFO    | scraper.client | Fetching article list page 1: https://support.optisigns.com/api/v2/help_center/en-us/articles?per_page=50
+2026-12-26T12:03:30.808Z [inf] 12:03:29 | INFO    | scraper.client | GET https://support.optisigns.com/api/v2/help_center/en-us/articles?per_page=50 (attempt 1/3)
+2026-12-26T12:03:30.808Z [inf] 12:03:30 | INFO    | scraper.client | Page 1 returned 50 article summaries
+2026-12-26T12:03:30.808Z [inf] 12:03:30 | INFO    | scraper.main | Create article 58353855836307: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/58353855836307.json (not found on disk)
+2026-12-26T12:03:30.808Z [inf] 12:03:30 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/58353855836307.json (attempt 1/3)
+2026-12-26T12:03:30.808Z [inf] 12:03:30 | INFO    | scraper.writer | Wrote articles_md/how-to-use-trash-to-restore-deleted-content.md (7444 chars)
+2026-12-26T12:03:30.808Z [inf] 12:03:30 | INFO    | scraper.main | Create article 58092679349907: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/58092679349907.json (not found on disk)
+2026-12-26T12:03:30.808Z [inf] 12:03:30 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/58092679349907.json (attempt 1/3)
+2026-12-26T12:03:30.808Z [inf] 12:03:30 | INFO    | scraper.writer | Wrote articles_md/how-to-use-the-25live-app.md (14863 chars)
+2026-12-26T12:03:30.885Z [inf] 12:03:30 | INFO    | scraper.main | Create article 57946980891027: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/57946980891027.json (not found on disk)
+2026-12-26T12:03:30.885Z [inf] 12:03:30 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/57946980891027.json (attempt 1/3)
+2026-12-26T12:03:31.029Z [inf] 12:03:30 | INFO    | scraper.writer | Wrote articles_md/optisigns-meeting-viewer-for-zoom.md (14526 chars)
+2026-12-26T12:03:31.191Z [inf] 12:03:31 | INFO    | scraper.main | Create article 57730354923923: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/57730354923923.json (not found on disk)
+2026-12-26T12:03:31.191Z [inf] 12:03:31 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/57730354923923.json (attempt 1/3)
+2026-12-26T12:03:31.351Z [inf] 12:03:31 | INFO    | scraper.writer | Wrote articles_md/billing-purchase-orders-invoices-and-tax-exemption.md (7747 chars)
+2026-12-26T12:03:31.843Z [inf] 12:03:31 | INFO    | scraper.main | Create article 57688527779219: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/57688527779219.json (not found on disk)
+2026-12-26T12:03:31.843Z [inf] 12:03:31 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/57688527779219.json (attempt 1/3)
+2026-12-26T12:03:31.843Z [inf] 12:03:31 | INFO    | scraper.writer | Wrote articles_md/ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector.md (10836 chars)
+2026-12-26T12:03:31.992Z [inf] 12:03:31 | INFO    | scraper.main | Create article 57645638683411: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/57645638683411.json (not found on disk)
+2026-12-26T12:03:31.992Z [inf] 12:03:31 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/57645638683411.json (attempt 1/3)
+2026-12-26T12:03:32.271Z [inf] 12:03:32 | INFO    | scraper.writer | Wrote articles_md/the-new-designer-complete-feature-guide.md (27671 chars)
+2026-12-26T12:03:32.422Z [inf] 12:03:32 | INFO    | scraper.main | Create article 56987330525587: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/56987330525587.json (not found on disk)
+2026-12-26T12:03:32.422Z [inf] 12:03:32 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/56987330525587.json (attempt 1/3)
+2026-12-26T12:03:32.851Z [inf] 12:03:32 | INFO    | scraper.writer | Wrote articles_md/connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md (10077 chars)
+2026-12-26T12:03:32.851Z [inf] 12:03:32 | INFO    | scraper.main | Create article 56498391179667: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/56498391179667.json (not found on disk)
+2026-12-26T12:03:32.851Z [inf] 12:03:32 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/56498391179667.json (attempt 1/3)
+2026-12-26T12:03:33.004Z [inf] 12:03:32 | INFO    | scraper.writer | Wrote articles_md/how-to-use-the-eventbrite-events-app.md (9261 chars)
+2026-12-26T12:03:33.183Z [inf] 12:03:33 | INFO    | scraper.main | Create article 56498363329683: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/56498363329683.json (not found on disk)
+2026-12-26T12:03:33.183Z [inf] 12:03:33 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/56498363329683.json (attempt 1/3)
+2026-12-26T12:03:33.382Z [inf] 12:03:33 | INFO    | scraper.writer | Wrote articles_md/how-to-use-the-air-quality-index-app.md (7608 chars)
+2026-12-26T12:03:33.960Z [inf] 12:03:33 | INFO    | scraper.main | Create article 56493703696659: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/56493703696659.json (not found on disk)
+2026-12-26T12:03:33.960Z [inf] 12:03:33 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/56493703696659.json (attempt 1/3)
+2026-12-26T12:03:33.960Z [inf] 12:03:33 | INFO    | scraper.writer | Wrote articles_md/how-to-display-datadog-dashboards-on-optisigns.md (12887 chars)
+2026-12-26T12:03:33.972Z [inf] 12:03:33 | INFO    | scraper.main | Create article 55906396437523: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55906396437523.json (not found on disk)
+2026-12-26T12:03:33.972Z [inf] 12:03:33 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55906396437523.json (attempt 1/3)
+2026-12-26T12:03:34.143Z [inf] 12:03:34 | INFO    | scraper.writer | Wrote articles_md/how-to-use-the-weather-radar-app.md (7059 chars)
+2026-12-26T12:03:34.433Z [inf] 12:03:34 | INFO    | scraper.main | Create article 55895814798739: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55895814798739.json (not found on disk)
+2026-12-26T12:03:34.433Z [inf] 12:03:34 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55895814798739.json (attempt 1/3)
+2026-12-26T12:03:34.994Z [inf] 12:03:34 | INFO    | scraper.writer | Wrote articles_md/how-to-display-salesforce-dashboards-and-reports-on-optisigns.md (21191 chars)
+2026-12-26T12:03:34.994Z [inf] 12:03:34 | INFO    | scraper.main | Create article 55719322614803: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55719322614803.json (not found on disk)
+2026-12-26T12:03:34.994Z [inf] 12:03:34 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55719322614803.json (attempt 1/3)
+2026-12-26T12:03:34.994Z [inf] 12:03:34 | INFO    | scraper.writer | Wrote articles_md/inbound-webhook-datasources-in-designer.md (14987 chars)
+2026-12-26T12:03:35.175Z [inf] 12:03:35 | INFO    | scraper.main | Create article 55709616003219: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55709616003219.json (not found on disk)
+2026-12-26T12:03:35.175Z [inf] 12:03:35 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55709616003219.json (attempt 1/3)
+2026-12-26T12:03:35.388Z [inf] 12:03:35 | INFO    | scraper.writer | Wrote articles_md/using-the-x-social-app-add-on.md (11652 chars)
+2026-12-26T12:03:36.031Z [inf] 12:03:35 | INFO    | scraper.main | Create article 55669121864979: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55669121864979.json (not found on disk)
+2026-12-26T12:03:36.031Z [inf] 12:03:35 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55669121864979.json (attempt 1/3)
+2026-12-26T12:03:36.031Z [inf] 12:03:35 | INFO    | scraper.writer | Wrote articles_md/using-the-flight-schedule-app.md (12186 chars)
+2026-12-26T12:03:36.031Z [inf] 12:03:35 | INFO    | scraper.main | Create article 55640830295187: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55640830295187.json (not found on disk)
+2026-12-26T12:03:36.031Z [inf] 12:03:35 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55640830295187.json (attempt 1/3)
+2026-12-26T12:03:36.180Z [inf] 12:03:36 | INFO    | scraper.writer | Wrote articles_md/using-the-japan-transit-app.md (10822 chars)
+2026-12-26T12:03:36.354Z [inf] 12:03:36 | INFO    | scraper.main | Create article 55450681344915: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55450681344915.json (not found on disk)
+2026-12-26T12:03:36.354Z [inf] 12:03:36 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55450681344915.json (attempt 1/3)
+2026-12-26T12:03:36.486Z [inf] 12:03:36 | INFO    | scraper.writer | Wrote articles_md/connect-sharepoint-news-to-optisigns-digital-signage.md (16558 chars)
+2026-12-26T12:03:37.067Z [inf] 12:03:36 | INFO    | scraper.main | Create article 55447693635731: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55447693635731.json (not found on disk)
+2026-12-26T12:03:37.067Z [inf] 12:03:36 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55447693635731.json (attempt 1/3)
+2026-12-26T12:03:37.067Z [inf] 12:03:36 | INFO    | scraper.writer | Wrote articles_md/how-to-display-grafana-dashboards-on-optisigns.md (32473 chars)
+2026-12-26T12:03:37.076Z [inf] 12:03:37 | INFO    | scraper.main | Create article 55416186918163: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55416186918163.json (not found on disk)
+2026-12-26T12:03:37.076Z [inf] 12:03:37 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55416186918163.json (attempt 1/3)
+2026-12-26T12:03:37.228Z [inf] 12:03:37 | INFO    | scraper.writer | Wrote articles_md/how-to-get-a-microsoft-teams-webhook-url-for-optisigns-broadcast.md (4918 chars)
+2026-12-26T12:03:37.436Z [inf] 12:03:37 | INFO    | scraper.main | Create article 55416185869331: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55416185869331.json (not found on disk)
+2026-12-26T12:03:37.436Z [inf] 12:03:37 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/55416185869331.json (attempt 1/3)
+2026-12-26T12:03:38.045Z [inf] 12:03:37 | INFO    | scraper.writer | Wrote articles_md/broadcast-send-scheduled-snapshots-of-your-dashboards.md (10476 chars)
+2026-12-26T12:03:38.045Z [inf] 12:03:38 | INFO    | scraper.main | Create article 54095075680275: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/54095075680275.json (not found on disk)
+2026-12-26T12:03:38.045Z [inf] 12:03:38 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/54095075680275.json (attempt 1/3)
+2026-12-26T12:03:38.317Z [inf] 12:03:38 | INFO    | scraper.writer | Wrote articles_md/optidev-add-on-free-trial-and-pricing.md (12984 chars)
+2026-12-26T12:03:38.515Z [inf] 12:03:38 | INFO    | scraper.main | Create article 53952018650515: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/53952018650515.json (not found on disk)
+2026-12-26T12:03:38.515Z [inf] 12:03:38 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/53952018650515.json (attempt 1/3)
+2026-12-26T12:03:39.018Z [inf] 12:03:38 | INFO    | scraper.writer | Wrote articles_md/how-to-display-databricks-dashboards-on-optisigns.md (16285 chars)
+2026-12-26T12:03:39.018Z [inf] 12:03:38 | INFO    | scraper.main | Create article 53497007807251: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/53497007807251.json (not found on disk)
+2026-12-26T12:03:39.018Z [inf] 12:03:38 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/53497007807251.json (attempt 1/3)
+2026-12-26T12:03:39.182Z [inf] 12:03:39 | INFO    | scraper.writer | Wrote articles_md/device-management-and-mass-provisioning.md (15159 chars)
+2026-12-26T12:03:39.354Z [inf] 12:03:39 | INFO    | scraper.main | Create article 53293393593491: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/53293393593491.json (not found on disk)
+2026-12-26T12:03:39.354Z [inf] 12:03:39 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/53293393593491.json (attempt 1/3)
+2026-12-26T12:03:39.514Z [inf] 12:03:39 | INFO    | scraper.writer | Wrote articles_md/refer-earn-optisigns-referral-program.md (5199 chars)
+2026-12-26T12:03:40.176Z [inf] 12:03:39 | INFO    | scraper.main | Create article 53216900345875: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/53216900345875.json (not found on disk)
+2026-12-26T12:03:40.176Z [inf] 12:03:39 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/53216900345875.json (attempt 1/3)
+2026-12-26T12:03:40.176Z [inf] 12:03:39 | INFO    | scraper.writer | Wrote articles_md/what-access-does-optisigns-have-to-my-account-and-devices.md (6122 chars)
+2026-12-26T12:03:40.176Z [inf] 12:03:40 | INFO    | scraper.main | Create article 53095698149011: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/53095698149011.json (not found on disk)
+2026-12-26T12:03:40.176Z [inf] 12:03:40 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/53095698149011.json (attempt 1/3)
+2026-12-26T12:03:40.347Z [inf] 12:03:40 | INFO    | scraper.writer | Wrote articles_md/using-the-japan-earthquake-app.md (4528 chars)
+2026-12-26T12:03:40.548Z [inf] 12:03:40 | INFO    | scraper.main | Create article 53028011485715: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/53028011485715.json (not found on disk)
+2026-12-26T12:03:40.548Z [inf] 12:03:40 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/53028011485715.json (attempt 1/3)
+2026-12-26T12:03:41.095Z [inf] 12:03:40 | INFO    | scraper.writer | Wrote articles_md/how-to-display-a-snowflake-dashboard-with-optisigns.md (8075 chars)
+2026-12-26T12:03:41.095Z [inf] 12:03:40 | INFO    | scraper.main | Create article 52523606879251: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/52523606879251.json (not found on disk)
+2026-12-26T12:03:41.095Z [inf] 12:03:40 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/52523606879251.json (attempt 1/3)
+2026-12-26T12:03:41.095Z [inf] 12:03:41 | INFO    | scraper.writer | Wrote articles_md/optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app.md (9373 chars)
+2026-12-26T12:03:41.290Z [inf] 12:03:41 | INFO    | scraper.main | Create article 52412502456083: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/52412502456083.json (not found on disk)
+2026-12-26T12:03:41.290Z [inf] 12:03:41 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/52412502456083.json (attempt 1/3)
+2026-12-26T12:03:41.427Z [inf] 12:03:41 | INFO    | scraper.writer | Wrote articles_md/connect-google-meet-hardware-to-optisigns-digital-signage.md (10750 chars)
+2026-12-26T12:03:41.616Z [inf] 12:03:41 | INFO    | scraper.main | Create article 52350277262483: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/52350277262483.json (not found on disk)
+2026-12-26T12:03:41.616Z [inf] 12:03:41 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/52350277262483.json (attempt 1/3)
+2026-12-26T12:03:42.073Z [inf] 12:03:41 | INFO    | scraper.writer | Wrote articles_md/connect-microsoft-teams-rooms-to-optisigns-digital-signage.md (17490 chars)
+2026-12-26T12:03:42.073Z [inf] 12:03:42 | INFO    | scraper.main | Create article 52113036672403: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/52113036672403.json (not found on disk)
+2026-12-26T12:03:42.073Z [inf] 12:03:42 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/52113036672403.json (attempt 1/3)
+2026-12-26T12:03:42.164Z [inf] 12:03:42 | INFO    | scraper.writer | Wrote articles_md/room-integrations-turn-your-meeting-rooms-into-digital-signage.md (8475 chars)
+2026-12-26T12:03:42.347Z [inf] 12:03:42 | INFO    | scraper.main | Create article 52069065128723: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/52069065128723.json (not found on disk)
+2026-12-26T12:03:42.347Z [inf] 12:03:42 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/52069065128723.json (attempt 1/3)
+2026-12-26T12:03:42.508Z [inf] 12:03:42 | INFO    | scraper.writer | Wrote articles_md/connect-zoom-rooms-to-optisigns-digital-signage.md (10683 chars)
+2026-12-26T12:03:42.671Z [inf] 12:03:42 | INFO    | scraper.main | Create article 51343184586643: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/51343184586643.json (not found on disk)
+2026-12-26T12:03:42.671Z [inf] 12:03:42 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/51343184586643.json (attempt 1/3)
+2026-12-26T12:03:43.173Z [inf] 12:03:42 | INFO    | scraper.writer | Wrote articles_md/connect-cisco-webex-rooms-to-optisigns-digital-signage.md (11492 chars)
+2026-12-26T12:03:43.173Z [inf] 12:03:42 | INFO    | scraper.main | Create article 49039295567891: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/49039295567891.json (not found on disk)
+2026-12-26T12:03:43.173Z [inf] 12:03:42 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/49039295567891.json (attempt 1/3)
+2026-12-26T12:03:43.191Z [inf] 12:03:43 | INFO    | scraper.writer | Wrote articles_md/chromeos-pwa-instructions.md (11403 chars)
+2026-12-26T12:03:43.392Z [inf] 12:03:43 | INFO    | scraper.main | Create article 48751096814995: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/48751096814995.json (not found on disk)
+2026-12-26T12:03:43.392Z [inf] 12:03:43 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/48751096814995.json (attempt 1/3)
+2026-12-26T12:03:43.526Z [inf] 12:03:43 | INFO    | scraper.writer | Wrote articles_md/how-to-use-the-google-ads-dashboard-app.md (7684 chars)
+2026-12-26T12:03:43.736Z [inf] 12:03:43 | INFO    | scraper.main | Create article 48656950622227: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/48656950622227.json (not found on disk)
+2026-12-26T12:03:43.736Z [inf] 12:03:43 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/48656950622227.json (attempt 1/3)
+2026-12-26T12:03:44.167Z [inf] 12:03:43 | INFO    | scraper.writer | Wrote articles_md/how-to-use-the-google-search-console-app.md (7536 chars)
+2026-12-26T12:03:44.167Z [inf] 12:03:44 | INFO    | scraper.main | Create article 48626115821459: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/48626115821459.json (not found on disk)
+2026-12-26T12:03:44.167Z [inf] 12:03:44 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/48626115821459.json (attempt 1/3)
+2026-12-26T12:03:44.236Z [inf] 12:03:44 | INFO    | scraper.writer | Wrote articles_md/how-to-use-the-youtube-dashboard-app.md (7460 chars)
+2026-12-26T12:03:44.444Z [inf] 12:03:44 | INFO    | scraper.main | Create article 48241081473043: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/48241081473043.json (not found on disk)
+2026-12-26T12:03:44.444Z [inf] 12:03:44 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/48241081473043.json (attempt 1/3)
+2026-12-26T12:03:44.650Z [inf] 12:03:44 | INFO    | scraper.writer | Wrote articles_md/operational-schedule-troubleshooting.md (11757 chars)
+2026-12-26T12:03:45.187Z [inf] 12:03:44 | INFO    | scraper.main | Create article 45619214182803: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/45619214182803.json (not found on disk)
+2026-12-26T12:03:45.187Z [inf] 12:03:44 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/45619214182803.json (attempt 1/3)
+2026-12-26T12:03:45.187Z [inf] 12:03:44 | INFO    | scraper.writer | Wrote articles_md/how-to-set-up-an-outlook-calendar-app-with-shared-permissions.md (5624 chars)
+2026-12-26T12:03:45.187Z [inf] 12:03:45 | INFO    | scraper.main | Create article 44890229616403: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/44890229616403.json (not found on disk)
+2026-12-26T12:03:45.187Z [inf] 12:03:45 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/44890229616403.json (attempt 1/3)
+2026-12-26T12:03:45.546Z [inf] 12:03:45 | INFO    | scraper.writer | Wrote articles_md/using-an-enterprise-network-802-1x-with-optisigns.md (6359 chars)
+2026-12-26T12:03:45.732Z [inf] 12:03:45 | INFO    | scraper.main | Create article 43657735780627: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/43657735780627.json (not found on disk)
+2026-12-26T12:03:45.732Z [inf] 12:03:45 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/43657735780627.json (attempt 1/3)
+2026-12-26T12:03:46.130Z [inf] 12:03:45 | INFO    | scraper.writer | Wrote articles_md/user-management-example-chain-restaurant-or-retail-store-with-multiple-locations.md (16336 chars)
+2026-12-26T12:03:46.220Z [inf] 12:03:46 | INFO    | scraper.main | Create article 42087942047379: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/42087942047379.json (not found on disk)
+2026-12-26T12:03:46.220Z [inf] 12:03:46 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/42087942047379.json (attempt 1/3)
+2026-12-26T12:03:46.349Z [inf] 12:03:46 | INFO    | scraper.writer | Wrote articles_md/getting-started-with-designer.md (20866 chars)
+2026-12-26T12:03:46.557Z [inf] 12:03:46 | INFO    | scraper.main | Create article 41432385864595: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/41432385864595.json (not found on disk)
+2026-12-26T12:03:46.557Z [inf] 12:03:46 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/41432385864595.json (attempt 1/3)
+2026-12-26T12:03:46.668Z [inf] 12:03:46 | INFO    | scraper.writer | Wrote articles_md/designer-2-0-new-features.md (14672 chars)
+2026-12-26T12:03:47.158Z [inf] 12:03:46 | INFO    | scraper.main | Create article 40736654972563: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/40736654972563.json (not found on disk)
+2026-12-26T12:03:47.158Z [inf] 12:03:46 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/40736654972563.json (attempt 1/3)
+2026-12-26T12:03:47.158Z [inf] 12:03:47 | INFO    | scraper.writer | Wrote articles_md/optisigns-pro-promax-player-troubleshooting-guide.md (14045 chars)
+2026-12-26T12:03:47.262Z [inf] 12:03:47 | INFO    | scraper.main | Create article 40671590645651: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/40671590645651.json (not found on disk)
+2026-12-26T12:03:47.262Z [inf] 12:03:47 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/40671590645651.json (attempt 1/3)
+2026-12-26T12:03:47.411Z [inf] 12:03:47 | INFO    | scraper.writer | Wrote articles_md/how-to-play-licensed-background-music-on-digital-signs-with-optisound.md (10180 chars)
+2026-12-26T12:03:47.640Z [inf] 12:03:47 | INFO    | scraper.main | Create article 40212027797523: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/40212027797523.json (not found on disk)
+2026-12-26T12:03:47.640Z [inf] 12:03:47 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/40212027797523.json (attempt 1/3)
+2026-12-26T12:03:47.759Z [inf] 12:03:47 | INFO    | scraper.writer | Wrote articles_md/disk-encryption.md (4114 chars)
+2026-12-26T12:03:48.200Z [inf] 12:03:47 | INFO    | scraper.main | Create article 40147900639891: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/40147900639891.json (not found on disk)
+2026-12-26T12:03:48.200Z [inf] 12:03:47 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/40147900639891.json (attempt 1/3)
+2026-12-26T12:03:48.228Z [inf] 12:03:48 | INFO    | scraper.writer | Wrote articles_md/optistick-troubleshooting-guide.md (16733 chars)
+2026-12-26T12:03:48.428Z [inf] 12:03:48 | INFO    | scraper.main | Create article 39488874989587: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/39488874989587.json (not found on disk)
+2026-12-26T12:03:48.428Z [inf] 12:03:48 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/39488874989587.json (attempt 1/3)
+2026-12-26T12:03:48.580Z [inf] 12:03:48 | INFO    | scraper.writer | Wrote articles_md/fixing-unexpected-screen-rotation-incorrect-orientation-with-optisigns-android-stick.md (2055 chars)
+2026-12-26T12:03:48.810Z [inf] 12:03:48 | INFO    | scraper.main | Create article 39250660729747: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/39250660729747.json (not found on disk)
+2026-12-26T12:03:48.810Z [inf] 12:03:48 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/39250660729747.json (attempt 1/3)
+2026-12-26T12:03:49.156Z [inf] 12:03:48 | INFO    | scraper.writer | Wrote articles_md/how-to-use-the-tableau-app.md (11375 chars)
+2026-12-26T12:03:49.156Z [inf] 12:03:49 | INFO    | scraper.main | Create article 39080869746067: https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/39080869746067.json (not found on disk)
+2026-12-26T12:03:49.156Z [inf] 12:03:49 | INFO    | scraper.client | GET https://optisignshelp.zendesk.com/api/v2/help_center/en-us/articles/39080869746067.json (attempt 1/3)
+2026-12-26T12:03:49.204Z [inf] 12:03:49 | INFO    | scraper.writer | Wrote articles_md/handle-oauth-authentication-using-api-gateway-pre-request-configuration.md (3463 chars)
+2026-12-26T12:03:49.406Z [inf] 12:03:49 | INFO    | scraper.main | Done: created 50, updated 0, skipped 0 in ./articles_md/
+2026-12-26T12:03:50.214Z [inf] 12:03:50 | INFO    | scraper.vector_store | Using existing Vector Store: ignore this (vs_6b2fa99053e88191af56b0914442b8be)
+2026-12-26T12:03:50.214Z [inf] 12:03:50 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: how-to-use-trash-to-restore-deleted-content.md
+2026-12-26T12:03:50.389Z [inf] 12:03:50 | INFO    | scraper.vector_store | Attaching how-to-use-trash-to-restore-deleted-content.md (file-Jxurp3mYtRbbYKDTdLdd3J) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:04:30.271Z [inf] 12:04:22 | INFO    | scraper.vector_store | Embedded how-to-use-trash-to-restore-deleted-content.md (file-Jxurp3mYtRbbYKDTdLdd3J): status=completed, chunks=1
+2026-12-26T12:04:30.271Z [inf] 12:04:22 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: how-to-use-the-25live-app.md
+2026-12-26T12:04:30.271Z [inf] 12:04:22 | INFO    | scraper.vector_store | Attaching how-to-use-the-25live-app.md (file-QdUimRR4QGCCYS7tdo4dhx) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:04:38.281Z [inf] 12:04:37 | INFO    | scraper.vector_store | Embedded how-to-use-the-25live-app.md (file-QdUimRR4QGCCYS7tdo4dhx): status=completed, chunks=1
+2026-12-26T12:04:38.281Z [inf] 12:04:37 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: optisigns-meeting-viewer-for-zoom.md
+2026-12-26T12:04:38.281Z [inf] 12:04:38 | INFO    | scraper.vector_store | Attaching optisigns-meeting-viewer-for-zoom.md (file-7bUNbbip3ChekPwZHcnSaH) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:04:58.524Z [inf] 12:04:54 | INFO    | scraper.vector_store | Embedded optisigns-meeting-viewer-for-zoom.md (file-7bUNbbip3ChekPwZHcnSaH): status=completed, chunks=1
+2026-12-26T12:04:58.524Z [inf] 12:04:54 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: billing-purchase-orders-invoices-and-tax-exemption.md
+2026-12-26T12:04:58.524Z [inf] 12:04:54 | INFO    | scraper.vector_store | Attaching billing-purchase-orders-invoices-and-tax-exemption.md (file-WeEoKu67ACiQ4RU9cr4TC9) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:05:07.282Z [inf] 12:05:07 | INFO    | scraper.vector_store | Embedded billing-purchase-orders-invoices-and-tax-exemption.md (file-WeEoKu67ACiQ4RU9cr4TC9): status=completed, chunks=1
+2026-12-26T12:05:07.282Z [inf] 12:05:07 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector.md
+2026-12-26T12:05:07.524Z [inf] 12:05:07 | INFO    | scraper.vector_store | Attaching ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector.md (file-6K3p5muyfCh55THwf1mmVP) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:05:27.895Z [inf] 12:05:21 | INFO    | scraper.vector_store | Embedded ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector.md (file-6K3p5muyfCh55THwf1mmVP): status=completed, chunks=1
+2026-12-26T12:05:27.895Z [inf] 12:05:21 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: the-new-designer-complete-feature-guide.md
+2026-12-26T12:05:27.895Z [inf] 12:05:21 | INFO    | scraper.vector_store | Attaching the-new-designer-complete-feature-guide.md (file-JFDVoqFbpPDDiiSdnxq4w6) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:05:27.895Z [inf] [railway-ssh] SSH connected
+2026-12-26T12:05:27.895Z [inf] [railway-ssh] shell session started
+2026-12-26T12:05:36.131Z [inf] 12:05:35 | INFO    | scraper.vector_store | Embedded the-new-designer-complete-feature-guide.md (file-JFDVoqFbpPDDiiSdnxq4w6): status=completed, chunks=1
+2026-12-26T12:05:36.131Z [inf] 12:05:35 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md
+2026-12-26T12:05:36.429Z [inf] 12:05:36 | INFO    | scraper.vector_store | Attaching connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md (file-5E1NURmr1okSV573Spbwd3) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:05:36.749Z [inf] [railway-ssh] shell session ended (exit -1, 11s)
+2026-12-26T12:05:36.753Z [inf] [railway-ssh] SSH disconnected (connection closed)
+2026-12-26T12:06:06.427Z [inf] 12:05:59 | INFO    | scraper.vector_store | Embedded connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md (file-5E1NURmr1okSV573Spbwd3): status=completed, chunks=1
+2026-12-26T12:06:06.427Z [inf] 12:05:59 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: how-to-use-the-eventbrite-events-app.md
+2026-12-26T12:06:06.427Z [inf] 12:05:59 | INFO    | scraper.vector_store | Attaching how-to-use-the-eventbrite-events-app.md (file-DVVhMyUueU14uZRw4WNbQE) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:06:46.810Z [inf] 12:06:40 | INFO    | scraper.vector_store | Embedded how-to-use-the-eventbrite-events-app.md (file-DVVhMyUueU14uZRw4WNbQE): status=completed, chunks=1
+2026-12-26T12:06:46.810Z [inf] 12:06:40 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: how-to-use-the-air-quality-index-app.md
+2026-12-26T12:06:46.810Z [inf] 12:06:41 | INFO    | scraper.vector_store | Attaching how-to-use-the-air-quality-index-app.md (file-Rdu6semhKGan5fRtg7bsRt) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:07:06.773Z [inf] 12:06:56 | INFO    | scraper.vector_store | Embedded how-to-use-the-air-quality-index-app.md (file-Rdu6semhKGan5fRtg7bsRt): status=completed, chunks=1
+2026-12-26T12:07:06.773Z [inf] 12:06:56 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: how-to-display-datadog-dashboards-on-optisigns.md
+2026-12-26T12:07:06.773Z [inf] 12:06:57 | INFO    | scraper.vector_store | Attaching how-to-display-datadog-dashboards-on-optisigns.md (file-T2HyEmePzjYijNmHedp5Xc) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:07:09.597Z [inf] 12:07:09 | INFO    | scraper.vector_store | Embedded how-to-display-datadog-dashboards-on-optisigns.md (file-T2HyEmePzjYijNmHedp5Xc): status=completed, chunks=1
+2026-12-26T12:07:09.597Z [inf] 12:07:09 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: how-to-use-the-weather-radar-app.md
+2026-12-26T12:07:10.116Z [inf] 12:07:10 | INFO    | scraper.vector_store | Attaching how-to-use-the-weather-radar-app.md (file-AKKsE4nPzHsXFystg4aiQz) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:07:29.584Z [inf] 12:07:27 | INFO    | scraper.vector_store | Embedded how-to-use-the-weather-radar-app.md (file-AKKsE4nPzHsXFystg4aiQz): status=completed, chunks=1
+2026-12-26T12:07:29.584Z [inf] 12:07:27 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: how-to-display-salesforce-dashboards-and-reports-on-optisigns.md
+2026-12-26T12:07:29.584Z [inf] 12:07:27 | INFO    | scraper.vector_store | Attaching how-to-display-salesforce-dashboards-and-reports-on-optisigns.md (file-5LDWhKHCgJoXP6zQypVTuj) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:07:49.624Z [inf] 12:07:41 | INFO    | scraper.vector_store | Embedded how-to-display-salesforce-dashboards-and-reports-on-optisigns.md (file-5LDWhKHCgJoXP6zQypVTuj): status=completed, chunks=1
+2026-12-26T12:07:49.624Z [inf] 12:07:41 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: inbound-webhook-datasources-in-designer.md
+2026-12-26T12:07:49.624Z [inf] 12:07:41 | INFO    | scraper.vector_store | Attaching inbound-webhook-datasources-in-designer.md (file-KbFQLpc2ArcHuXYGZFfKoD) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:08:19.535Z [inf] 12:08:15 | INFO    | scraper.vector_store | Embedded inbound-webhook-datasources-in-designer.md (file-KbFQLpc2ArcHuXYGZFfKoD): status=completed, chunks=1
+2026-12-26T12:08:19.535Z [inf] 12:08:15 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: using-the-x-social-app-add-on.md
+2026-12-26T12:08:19.535Z [inf] 12:08:16 | INFO    | scraper.vector_store | Attaching using-the-x-social-app-add-on.md (file-UuTznmxkAnrzfSRPsq9dzD) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:08:39.856Z [inf] 12:08:33 | INFO    | scraper.vector_store | Embedded using-the-x-social-app-add-on.md (file-UuTznmxkAnrzfSRPsq9dzD): status=completed, chunks=1
+2026-12-26T12:08:39.856Z [inf] 12:08:33 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: using-the-flight-schedule-app.md
+2026-12-26T12:08:39.856Z [inf] 12:08:33 | INFO    | scraper.vector_store | Attaching using-the-flight-schedule-app.md (file-VEShHfZtuwNoYvgbGjkHHY) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:08:47.027Z [inf] 12:08:46 | INFO    | scraper.vector_store | Embedded using-the-flight-schedule-app.md (file-VEShHfZtuwNoYvgbGjkHHY): status=completed, chunks=1
+2026-12-26T12:08:47.027Z [inf] 12:08:46 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: using-the-japan-transit-app.md
+2026-12-26T12:08:47.123Z [inf] 12:08:47 | INFO    | scraper.vector_store | Attaching using-the-japan-transit-app.md (file-UdhWQLQPW1peH1yriP3dLS) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:09:06.858Z [inf] 12:09:04 | INFO    | scraper.vector_store | Embedded using-the-japan-transit-app.md (file-UdhWQLQPW1peH1yriP3dLS): status=completed, chunks=1
+2026-12-26T12:09:06.858Z [inf] 12:09:04 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: connect-sharepoint-news-to-optisigns-digital-signage.md
+2026-12-26T12:09:06.858Z [inf] 12:09:04 | INFO    | scraper.vector_store | Attaching connect-sharepoint-news-to-optisigns-digital-signage.md (file-WVhPFY4Mv9ymmeycoM8dBj) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:09:26.967Z [inf] 12:09:26 | INFO    | scraper.vector_store | Embedded connect-sharepoint-news-to-optisigns-digital-signage.md (file-WVhPFY4Mv9ymmeycoM8dBj): status=completed, chunks=1
+2026-12-26T12:09:26.967Z [inf] 12:09:26 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: how-to-display-grafana-dashboards-on-optisigns.md
+2026-12-26T12:09:26.967Z [inf] 12:09:26 | INFO    | scraper.vector_store | Attaching how-to-display-grafana-dashboards-on-optisigns.md (file-5UUbcGh5NxvbT6prkS1LMX) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:09:57.496Z [inf] 12:09:55 | INFO    | scraper.vector_store | Embedded how-to-display-grafana-dashboards-on-optisigns.md (file-5UUbcGh5NxvbT6prkS1LMX): status=completed, chunks=1
+2026-12-26T12:09:57.496Z [inf] 12:09:55 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: how-to-get-a-microsoft-teams-webhook-url-for-optisigns-broadcast.md
+2026-12-26T12:09:57.496Z [inf] 12:09:55 | INFO    | scraper.vector_store | Attaching how-to-get-a-microsoft-teams-webhook-url-for-optisigns-broadcast.md (file-TC1U5ZeNNrU6uoRkdcAniF) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:10:17.501Z [inf] 12:10:13 | INFO    | scraper.vector_store | Embedded how-to-get-a-microsoft-teams-webhook-url-for-optisigns-broadcast.md (file-TC1U5ZeNNrU6uoRkdcAniF): status=completed, chunks=1
+2026-12-26T12:10:17.501Z [inf] 12:10:13 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: broadcast-send-scheduled-snapshots-of-your-dashboards.md
+2026-12-26T12:10:17.501Z [inf] 12:10:14 | INFO    | scraper.vector_store | Attaching broadcast-send-scheduled-snapshots-of-your-dashboards.md (file-QLiRG2h56KaeMLZAsYUgNT) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:10:37.641Z [inf] 12:10:27 | INFO    | scraper.vector_store | Embedded broadcast-send-scheduled-snapshots-of-your-dashboards.md (file-QLiRG2h56KaeMLZAsYUgNT): status=completed, chunks=1
+2026-12-26T12:10:37.641Z [inf] 12:10:27 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: optidev-add-on-free-trial-and-pricing.md
+2026-12-26T12:10:37.641Z [inf] 12:10:27 | INFO    | scraper.vector_store | Attaching optidev-add-on-free-trial-and-pricing.md (file-3CEFuCXdL8hsspzc7nrMjU) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:10:41.609Z [inf] 12:10:41 | INFO    | scraper.vector_store | Embedded optidev-add-on-free-trial-and-pricing.md (file-3CEFuCXdL8hsspzc7nrMjU): status=completed, chunks=1
+2026-12-26T12:10:41.609Z [inf] 12:10:41 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: how-to-display-databricks-dashboards-on-optisigns.md
+2026-12-26T12:10:42.176Z [inf] 12:10:42 | INFO    | scraper.vector_store | Attaching how-to-display-databricks-dashboards-on-optisigns.md (file-67TgbD3iASK1NLG22SqJaz) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:11:02.072Z [inf] 12:10:56 | INFO    | scraper.vector_store | Embedded how-to-display-databricks-dashboards-on-optisigns.md (file-67TgbD3iASK1NLG22SqJaz): status=completed, chunks=1
+2026-12-26T12:11:02.072Z [inf] 12:10:56 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: device-management-and-mass-provisioning.md
+2026-12-26T12:11:02.072Z [inf] 12:10:57 | INFO    | scraper.vector_store | Attaching device-management-and-mass-provisioning.md (file-CVWtuiU6b5PiaV2fgRKkS7) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:11:11.002Z [inf] 12:11:10 | INFO    | scraper.vector_store | Embedded device-management-and-mass-provisioning.md (file-CVWtuiU6b5PiaV2fgRKkS7): status=completed, chunks=1
+2026-12-26T12:11:11.002Z [inf] 12:11:10 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: refer-earn-optisigns-referral-program.md
+2026-12-26T12:11:12.090Z [inf] 12:11:11 | INFO    | scraper.vector_store | Attaching refer-earn-optisigns-referral-program.md (file-NTgrrTCmsa69hbka2cEqC9) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:11:42.256Z [inf] 12:11:36 | INFO    | scraper.vector_store | Embedded refer-earn-optisigns-referral-program.md (file-NTgrrTCmsa69hbka2cEqC9): status=completed, chunks=1
+2026-12-26T12:11:42.256Z [inf] 12:11:36 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: what-access-does-optisigns-have-to-my-account-and-devices.md
+2026-12-26T12:11:42.256Z [inf] 12:11:36 | INFO    | scraper.vector_store | Attaching what-access-does-optisigns-have-to-my-account-and-devices.md (file-7keRgZod7hw1KUQBfVsT8a) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:11:49.261Z [inf] 12:11:48 | INFO    | scraper.vector_store | Embedded what-access-does-optisigns-have-to-my-account-and-devices.md (file-7keRgZod7hw1KUQBfVsT8a): status=completed, chunks=1
+2026-12-26T12:11:49.261Z [inf] 12:11:48 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: using-the-japan-earthquake-app.md
+2026-12-26T12:11:49.291Z [inf] 12:11:49 | INFO    | scraper.vector_store | Attaching using-the-japan-earthquake-app.md (file-B1KCM7gofTsJjKpDu3T63m) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:12:09.495Z [inf] 12:12:01 | INFO    | scraper.vector_store | Embedded using-the-japan-earthquake-app.md (file-B1KCM7gofTsJjKpDu3T63m): status=completed, chunks=1
+2026-12-26T12:12:09.495Z [inf] 12:12:01 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: how-to-display-a-snowflake-dashboard-with-optisigns.md
+2026-12-26T12:12:09.495Z [inf] 12:12:01 | INFO    | scraper.vector_store | Attaching how-to-display-a-snowflake-dashboard-with-optisigns.md (file-8mr7E5jsBmi2EQVkmRUb6y) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:12:19.101Z [inf] 12:12:18 | INFO    | scraper.vector_store | Embedded how-to-display-a-snowflake-dashboard-with-optisigns.md (file-8mr7E5jsBmi2EQVkmRUb6y): status=completed, chunks=1
+2026-12-26T12:12:19.101Z [inf] 12:12:18 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app.md
+2026-12-26T12:12:19.246Z [inf] 12:12:19 | INFO    | scraper.vector_store | Attaching optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app.md (file-9jSwt8Bq1NCMb4AsWbP8Yp) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:12:49.284Z [inf] 12:12:47 | INFO    | scraper.vector_store | Embedded optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app.md (file-9jSwt8Bq1NCMb4AsWbP8Yp): status=completed, chunks=1
+2026-12-26T12:12:49.284Z [inf] 12:12:47 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: connect-google-meet-hardware-to-optisigns-digital-signage.md
+2026-12-26T12:12:49.284Z [inf] 12:12:48 | INFO    | scraper.vector_store | Attaching connect-google-meet-hardware-to-optisigns-digital-signage.md (file-MYtQdovx2yFucPDRqj7xPb) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:13:08.920Z [inf] 12:13:03 | INFO    | scraper.vector_store | Embedded connect-google-meet-hardware-to-optisigns-digital-signage.md (file-MYtQdovx2yFucPDRqj7xPb): status=completed, chunks=1
+2026-12-26T12:13:08.920Z [inf] 12:13:03 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: connect-microsoft-teams-rooms-to-optisigns-digital-signage.md
+2026-12-26T12:13:08.920Z [inf] 12:13:03 | INFO    | scraper.vector_store | Attaching connect-microsoft-teams-rooms-to-optisigns-digital-signage.md (file-Pk3fuMNs5VoqYHdF6XgL57) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:13:28.741Z [inf] 12:13:20 | INFO    | scraper.vector_store | Embedded connect-microsoft-teams-rooms-to-optisigns-digital-signage.md (file-Pk3fuMNs5VoqYHdF6XgL57): status=completed, chunks=1
+2026-12-26T12:13:28.741Z [inf] 12:13:20 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: room-integrations-turn-your-meeting-rooms-into-digital-signage.md
+2026-12-26T12:13:28.741Z [inf] 12:13:20 | INFO    | scraper.vector_store | Attaching room-integrations-turn-your-meeting-rooms-into-digital-signage.md (file-2nmQ6xSihUkPK6SxMaW2sR) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:13:35.189Z [inf] 12:13:35 | INFO    | scraper.vector_store | Embedded room-integrations-turn-your-meeting-rooms-into-digital-signage.md (file-2nmQ6xSihUkPK6SxMaW2sR): status=completed, chunks=1
+2026-12-26T12:13:35.189Z [inf] 12:13:35 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: connect-zoom-rooms-to-optisigns-digital-signage.md
+2026-12-26T12:13:35.807Z [inf] 12:13:35 | INFO    | scraper.vector_store | Attaching connect-zoom-rooms-to-optisigns-digital-signage.md (file-3n7JmRQsdQ9VVnsR7S79YN) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:14:06.013Z [inf] 12:13:59 | INFO    | scraper.vector_store | Embedded connect-zoom-rooms-to-optisigns-digital-signage.md (file-3n7JmRQsdQ9VVnsR7S79YN): status=completed, chunks=1
+2026-12-26T12:14:06.013Z [inf] 12:13:59 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: connect-cisco-webex-rooms-to-optisigns-digital-signage.md
+2026-12-26T12:14:06.013Z [inf] 12:13:59 | INFO    | scraper.vector_store | Attaching connect-cisco-webex-rooms-to-optisigns-digital-signage.md (file-5Sipnj1VtwQsTjjwGvYyyH) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:14:12.918Z [inf] 12:14:12 | INFO    | scraper.vector_store | Embedded connect-cisco-webex-rooms-to-optisigns-digital-signage.md (file-5Sipnj1VtwQsTjjwGvYyyH): status=completed, chunks=1
+2026-12-26T12:14:12.919Z [inf] 12:14:12 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: chromeos-pwa-instructions.md
+2026-12-26T12:14:13.434Z [inf] 12:14:13 | INFO    | scraper.vector_store | Attaching chromeos-pwa-instructions.md (file-6JbSYFqkAf6HvmF26mBDbv) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:14:53.875Z [inf] 12:14:47 | INFO    | scraper.vector_store | Embedded chromeos-pwa-instructions.md (file-6JbSYFqkAf6HvmF26mBDbv): status=completed, chunks=1
+2026-12-26T12:14:53.875Z [inf] 12:14:47 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: how-to-use-the-google-ads-dashboard-app.md
+2026-12-26T12:14:53.875Z [inf] 12:14:47 | INFO    | scraper.vector_store | Attaching how-to-use-the-google-ads-dashboard-app.md (file-1EfDiXzdHWgthT2ngERyW9) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:15:13.615Z [inf] 12:15:04 | INFO    | scraper.vector_store | Embedded how-to-use-the-google-ads-dashboard-app.md (file-1EfDiXzdHWgthT2ngERyW9): status=completed, chunks=1
+2026-12-26T12:15:13.615Z [inf] 12:15:04 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: how-to-use-the-google-search-console-app.md
+2026-12-26T12:15:13.615Z [inf] 12:15:05 | INFO    | scraper.vector_store | Attaching how-to-use-the-google-search-console-app.md (file-LmGZvPd3qvFvooBDQvpwVo) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:15:21.563Z [inf] 12:15:21 | INFO    | scraper.vector_store | Embedded how-to-use-the-google-search-console-app.md (file-LmGZvPd3qvFvooBDQvpwVo): status=completed, chunks=1
+2026-12-26T12:15:21.563Z [inf] 12:15:21 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: how-to-use-the-youtube-dashboard-app.md
+2026-12-26T12:15:21.860Z [inf] 12:15:21 | INFO    | scraper.vector_store | Attaching how-to-use-the-youtube-dashboard-app.md (file-LbDAHgKt1iQPPPDuRUXGiu) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:15:41.973Z [inf] 12:15:36 | INFO    | scraper.vector_store | Embedded how-to-use-the-youtube-dashboard-app.md (file-LbDAHgKt1iQPPPDuRUXGiu): status=completed, chunks=1
+2026-12-26T12:15:41.973Z [inf] 12:15:36 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: operational-schedule-troubleshooting.md
+2026-12-26T12:15:41.973Z [inf] 12:15:37 | INFO    | scraper.vector_store | Attaching operational-schedule-troubleshooting.md (file-S1RCmyfSkvJYFkEsBeoVSn) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:16:01.694Z [inf] 12:15:55 | INFO    | scraper.vector_store | Embedded operational-schedule-troubleshooting.md (file-S1RCmyfSkvJYFkEsBeoVSn): status=completed, chunks=1
+2026-12-26T12:16:01.694Z [inf] 12:15:55 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: how-to-set-up-an-outlook-calendar-app-with-shared-permissions.md
+2026-12-26T12:16:01.694Z [inf] 12:15:55 | INFO    | scraper.vector_store | Attaching how-to-set-up-an-outlook-calendar-app-with-shared-permissions.md (file-MvNwP9JX9ys4RLG6fhDrov) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:16:10.549Z [inf] 12:16:10 | INFO    | scraper.vector_store | Embedded how-to-set-up-an-outlook-calendar-app-with-shared-permissions.md (file-MvNwP9JX9ys4RLG6fhDrov): status=completed, chunks=1
+2026-12-26T12:16:10.549Z [inf] 12:16:10 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: using-an-enterprise-network-802-1x-with-optisigns.md
+2026-12-26T12:16:10.754Z [inf] 12:16:10 | INFO    | scraper.vector_store | Attaching using-an-enterprise-network-802-1x-with-optisigns.md (file-NqXCD6JTwwk8eCHXwugd1h) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:16:30.754Z [inf] 12:16:25 | INFO    | scraper.vector_store | Embedded using-an-enterprise-network-802-1x-with-optisigns.md (file-NqXCD6JTwwk8eCHXwugd1h): status=completed, chunks=1
+2026-12-26T12:16:30.754Z [inf] 12:16:25 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: user-management-example-chain-restaurant-or-retail-store-with-multiple-locations.md
+2026-12-26T12:16:30.754Z [inf] 12:16:26 | INFO    | scraper.vector_store | Attaching user-management-example-chain-restaurant-or-retail-store-with-multiple-locations.md (file-JUBZbZHpRL4RNongduP6rX) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:17:00.633Z [inf] 12:16:58 | INFO    | scraper.vector_store | Embedded user-management-example-chain-restaurant-or-retail-store-with-multiple-locations.md (file-JUBZbZHpRL4RNongduP6rX): status=completed, chunks=1
+2026-12-26T12:17:00.633Z [inf] 12:16:58 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: getting-started-with-designer.md
+2026-12-26T12:17:00.633Z [inf] 12:16:58 | INFO    | scraper.vector_store | Attaching getting-started-with-designer.md (file-P8WpeueY412Dot7QzNEgH8) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:17:20.605Z [inf] 12:17:19 | INFO    | scraper.vector_store | Embedded getting-started-with-designer.md (file-P8WpeueY412Dot7QzNEgH8): status=completed, chunks=1
+2026-12-26T12:17:20.605Z [inf] 12:17:19 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: designer-2-0-new-features.md
+2026-12-26T12:17:20.605Z [inf] 12:17:20 | INFO    | scraper.vector_store | Attaching designer-2-0-new-features.md (file-FxY8xnmmqqbLMYCjG1eUpe) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:17:40.948Z [inf] 12:17:35 | INFO    | scraper.vector_store | Embedded designer-2-0-new-features.md (file-FxY8xnmmqqbLMYCjG1eUpe): status=completed, chunks=1
+2026-12-26T12:17:40.948Z [inf] 12:17:35 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: optisigns-pro-promax-player-troubleshooting-guide.md
+2026-12-26T12:17:40.948Z [inf] 12:17:35 | INFO    | scraper.vector_store | Attaching optisigns-pro-promax-player-troubleshooting-guide.md (file-GwWT6tqtct6P5KdkpWjvFZ) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:17:47.555Z [inf] 12:17:47 | INFO    | scraper.vector_store | Embedded optisigns-pro-promax-player-troubleshooting-guide.md (file-GwWT6tqtct6P5KdkpWjvFZ): status=completed, chunks=1
+2026-12-26T12:17:47.555Z [inf] 12:17:47 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: how-to-play-licensed-background-music-on-digital-signs-with-optisound.md
+2026-12-26T12:17:47.555Z [inf] 12:17:47 | INFO    | scraper.vector_store | Attaching how-to-play-licensed-background-music-on-digital-signs-with-optisound.md (file-Xao33BoPNuFyjUtcQtvha7) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:18:17.634Z [inf] 12:18:08 | INFO    | scraper.vector_store | Embedded how-to-play-licensed-background-music-on-digital-signs-with-optisound.md (file-Xao33BoPNuFyjUtcQtvha7): status=completed, chunks=1
+2026-12-26T12:18:17.634Z [inf] 12:18:08 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: disk-encryption.md
+2026-12-26T12:18:17.634Z [inf] 12:18:08 | INFO    | scraper.vector_store | Attaching disk-encryption.md (file-3R887HyXfk7XW7pN5bPXYS) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:18:37.203Z [inf] 12:18:27 | INFO    | scraper.vector_store | Embedded disk-encryption.md (file-3R887HyXfk7XW7pN5bPXYS): status=completed, chunks=1
+2026-12-26T12:18:37.203Z [inf] 12:18:27 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: optistick-troubleshooting-guide.md
+2026-12-26T12:18:37.203Z [inf] 12:18:28 | INFO    | scraper.vector_store | Attaching optistick-troubleshooting-guide.md (file-5a6rLDhrcDdhtpXPfbZFwg) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:18:57.208Z [inf] 12:18:54 | INFO    | scraper.vector_store | Embedded optistick-troubleshooting-guide.md (file-5a6rLDhrcDdhtpXPfbZFwg): status=completed, chunks=1
+2026-12-26T12:18:57.208Z [inf] 12:18:54 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: fixing-unexpected-screen-rotation-incorrect-orientation-with-optisigns-android-stick.md
+2026-12-26T12:18:57.208Z [inf] 12:18:55 | INFO    | scraper.vector_store | Attaching fixing-unexpected-screen-rotation-incorrect-orientation-with-optisigns-android-stick.md (file-BAqBpyJzkKJ48CDJB6HWjm) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:19:27.705Z [inf] 12:19:23 | INFO    | scraper.vector_store | Embedded fixing-unexpected-screen-rotation-incorrect-orientation-with-optisigns-android-stick.md (file-BAqBpyJzkKJ48CDJB6HWjm): status=completed, chunks=1
+2026-12-26T12:19:27.705Z [inf] 12:19:23 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: how-to-use-the-tableau-app.md
+2026-12-26T12:19:27.705Z [inf] 12:19:24 | INFO    | scraper.vector_store | Attaching how-to-use-the-tableau-app.md (file-NfguF5UwSrR689ipUUCve3) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:19:37.459Z [inf] 12:19:37 | INFO    | scraper.vector_store | Embedded how-to-use-the-tableau-app.md (file-NfguF5UwSrR689ipUUCve3): status=completed, chunks=1
+2026-12-26T12:19:37.459Z [inf] 12:19:37 | INFO    | scraper.vector_store | Uploading changed file to OpenAI: handle-oauth-authentication-using-api-gateway-pre-request-configuration.md
+2026-12-26T12:19:37.929Z [inf] 12:19:37 | INFO    | scraper.vector_store | Attaching handle-oauth-authentication-using-api-gateway-pre-request-configuration.md (file-AWYuVckMMmTVvNvHJb5yM7) to Vector Store vs_6b2fa99053e88191af56b0914442b8be
+2026-12-26T12:19:58.223Z [inf] 12:19:49 | INFO    | scraper.vector_store | Embedded handle-oauth-authentication-using-api-gateway-pre-request-configuration.md (file-AWYuVckMMmTVvNvHJb5yM7): status=completed, chunks=1
+2026-12-26T12:19:58.223Z [inf] 12:19:49 | INFO    | scraper.vector_store | Vector Store sync complete (vs_6b2fa99053e88191af56b0914442b8be): candidates=50, embedded=50, skipped=0, failed=0, total_chunks=50
