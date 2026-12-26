@@ -42,6 +42,11 @@ def clean_html_to_markdown(
         removed_tags += 1
 
     for el in soup.find_all(True):
+        if el.decomposed or el.parent is None:
+            continue
+        attrs = el.attrs
+        if not attrs:
+            continue
         classes = el.get("class") or []
         el_id = el.get("id") or ""
         role = el.get("role") or ""

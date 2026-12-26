@@ -2,11 +2,13 @@ import argparse
 import logging
 import os
 import time
+from dataclasses import dataclass, field
 from .cleaner import clean_html_to_markdown, slugify
 from .client import create_session, fetch_json, iter_articles_summaries
 from .guard import evaluate_article_guard, load_existing_state
 from .logger import setup_logging
 from .writer import resolve_unique_slug, write_article_markdown
+from .vector_store import sync_paths_to_vector_store
 
 LIST_URL = (
     "https://support.optisigns.com/api/v2/"
@@ -16,27 +18,27 @@ OUTPUT_DIR = "articles_md"
 logger = logging.getLogger("scraper.main")
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser(
-        description="Fetch OptiSigns Zendesk articles as Markdown."
-    )
-    parser.add_argument(
-        "--debug",
-        action="store_true",
-        help="Enable verbose HTTP and HTML-parsing logs."
-    )
-    args = parser.parse_args()
+@dataclass
+class SyncResult:
+    created: list[str] = field(default_factory=list)
+    updated: list[str] = field(default_factory=list)
+    skipped: list[str] = field(default_factory=list)
 
-    setup_logging(logging.DEBUG if args.debug else logging.INFO)
+    @property
+    def changed_files(self) -> list[str]:
+        # Deduplicate while preserving order
+        return list(dict.fromkeys(self.created + self.updated))
+
+
+def run_scraper(output_dir: str = OUTPUT_DIR) -> SyncResult:
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     session = create_session()
 
     existing_by_id, used_slugs = load_existing_state(OUTPUT_DIR)
     seen_urls: set[str] = set()
-    created_count = 0
-    updated_count = 0
-    skipped_count = 0
-    for summary in iter_articles_summaries(session, LIST_URL):
+    result = SyncResult()
+
+    for summary in iter_articles_summaries(session, LIST_URL, False):
         article_url = summary.get("url")
         if not article_url or article_url in seen_urls:
             continue
@@ -56,7 +58,7 @@ def main() -> None:
         )
 
         if action == "skip":
-            skipped_count += 1
+            result.skipped.append(base_slug)
             logger.debug("Skipping article %s: %s", article_id, reason)
             continue
 
@@ -78,7 +80,7 @@ def main() -> None:
             existing_by_id
         )
         if action == "skip":
-            skipped_count += 1
+            result.skipped.append(str(article_id))
             logger.debug("Skipping article %s after detail check: %s",
                          article_id, reason)
             continue
@@ -130,19 +132,58 @@ def main() -> None:
             )
 
         if action == "update":
-            updated_count += 1
+            result.updated.append(file_path)
         else:
-            created_count += 1
+            result.created.append(file_path)
 
         time.sleep(0.2)
 
     logger.info(
         "Done: created %d, updated %d, skipped %d in ./%s/",
-        created_count,
-        updated_count,
-        skipped_count,
+        len(result.created),
+        len(result.updated),
+        len(result.skipped),
         OUTPUT_DIR,
     )
+
+    return result
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(
+        description="Fetch OptiSigns Zendesk articles as Markdown."
+    )
+    parser.add_argument(
+        "--debug",
+        action="store_true",
+        help="Enable verbose HTTP and HTML-parsing logs."
+    )
+    parser.add_argument(
+        "--upload-vector-store",
+        action="store_true",
+        help="Upload and attach only newly created or " +
+        "updated articles to OpenAI Vector Store.",
+    )
+    parser.add_argument(
+        "--vector-store-id",
+        default=os.getenv("OPENAI_VECTOR_STORE_ID")
+    )
+    parser.add_argument(
+        "--store-name",
+        default="OptiSigns Help Center Articles"
+    )
+    args = parser.parse_args()
+
+    setup_logging(logging.DEBUG if args.debug else logging.INFO)
+    result = run_scraper(OUTPUT_DIR)
+
+    if args.upload_vector_store:
+        sync_paths_to_vector_store(
+            file_paths=result.changed_files,
+            vector_store_id=args.vector_store_id,
+            store_name=args.store_name,
+            state_path=os.path.join(OUTPUT_DIR, ".vector_store_state.json"),
+        )
 
 
 if __name__ == "__main__":
